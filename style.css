@@ -1,0 +1,65 @@
+*{
+    font-family: "Roboto", sans-serif;
+    background-color: #efeeb4;
+}
+
+nav{
+    display: inline;
+    margin-left: 40%;
+    
+}
+
+nav a {
+    color: #454d66;
+}
+video{
+    width: 700px;
+    height: 700px;
+}
+#about{
+    margin-left: 20%;
+}
+table, th,td{
+    font-size: 20px;
+    width: 700px;
+    border: 4px  #58b368 solid;
+    border-collapse: collapse;
+    padding: 24px;
+    margin: auto;
+
+}
+h1{
+    color: #309975;
+}
+img{
+    height: 500px;
+    width: 700px;
+}
+form{
+    width: 376px;
+    margin: auto;
+}
+
+input{
+    margin-left: 56px;
+    margin-bottom: 20px;
+}
+#pas{
+    margin-left: 27px;
+}
+footer{
+    text-align: center;
+
+}
+a{
+    margin-left: 15px;
+}
+#home{
+    margin-left: 25%;
+}
+#button{
+    border-radius: 20px;
+    height: 50px;
+    width: 80px;
+    
+}
